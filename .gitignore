@@ -1,4 +1,16 @@
-build64/
-build/
+_my/*
+.claude/
+build*/
+*.i64
+# Exception: keep test fixture database
+!tests/cfg_demo1.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.pdb
+*.obj
+*.ilk
 .vscode/launch.json
 .vscode/tasks.json

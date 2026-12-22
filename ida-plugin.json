@@ -2,7 +2,7 @@
   "IDAMetadataDescriptorVersion": 1,
   "plugin": {
     "name": "StrikeOut",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "entryPoint": "strikeout",
     "description": "Hex-Rays Decompiler plugin to delete (hide) statements from the AST, simplifying pseudocode output. Supports patching with NOPs, persistence, and undo.",
     "urls": {
@@ -18,12 +18,20 @@
       "decompilation",
       "deobfuscation"
     ],
+    "keywords": [
+      "decompiler",
+      "hex-rays",
+      "pseudocode",
+      "ast",
+      "deobfuscation"
+    ],
     "idaVersions": ">=9.0",
     "platforms": [
       "windows-x86_64",
       "linux-x86_64",
+      "macos-x86_64",
       "macos-aarch64"
     ],
-    "license": "MIT"
+    "license": "LicenseRef-Human-Origin-Source-1.0"
   }
 }
